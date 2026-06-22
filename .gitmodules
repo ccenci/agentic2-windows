@@ -1,0 +1,3 @@
+[submodule "agentworkflows_new"]
+	path = agentworkflows_new
+	url = .\\agentworkflows_new
