@@ -1,3 +1,3 @@
 [submodule "agentworkflows"]
 	path = agentworkflows
-	url = ./agentworkflows
+	url = https://github.com/ccenci/agentworkflows-windows.git
